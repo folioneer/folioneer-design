@@ -1,0 +1,146 @@
+{
+  "1451-light-dividend-asset-currency.png": [
+    [
+      0.1,
+      0.3906,
+      0.8,
+      0.0825
+    ]
+  ],
+  "1451-light-dividend-asset-currency-current.png": [
+    [
+      0.1,
+      0.4219,
+      0.0205,
+      0.02
+    ]
+  ],
+  "1451-light-dividend-account-currency.png": [
+    [
+      0.1,
+      0.4463,
+      0.8,
+      0.0825
+    ]
+  ],
+  "1451-light-dividend-account-currency-current.png": [
+    [
+      0.1,
+      0.4775,
+      0.0205,
+      0.02
+    ]
+  ],
+  "1451-light-edit-dividend-asset-currency.png": [
+    [
+      0.1,
+      0.3775,
+      0.8,
+      0.0825
+    ]
+  ],
+  "1451-light-edit-dividend-account-currency.png": [
+    [
+      0.1,
+      0.3775,
+      0.8,
+      0.0825
+    ]
+  ],
+  "1451-light-return-of-capital.png": [
+    [
+      0.1,
+      0.4256,
+      0.8,
+      0.0825
+    ]
+  ],
+  "1451-light-return-of-capital-current.png": [
+    [
+      0.1,
+      0.4594,
+      0.0205,
+      0.02
+    ]
+  ],
+  "1451-light-edit-return-of-capital.png": [
+    [
+      0.1,
+      0.3775,
+      0.8,
+      0.0825
+    ]
+  ],
+  "1451-dark-dividend-asset-currency.png": [
+    [
+      0.1,
+      0.3906,
+      0.8,
+      0.0825
+    ]
+  ],
+  "1451-dark-dividend-asset-currency-current.png": [
+    [
+      0.1,
+      0.4219,
+      0.0205,
+      0.02
+    ]
+  ],
+  "1451-dark-dividend-account-currency.png": [
+    [
+      0.1,
+      0.4463,
+      0.8,
+      0.0825
+    ]
+  ],
+  "1451-dark-dividend-account-currency-current.png": [
+    [
+      0.1,
+      0.4775,
+      0.0205,
+      0.02
+    ]
+  ],
+  "1451-dark-edit-dividend-asset-currency.png": [
+    [
+      0.1,
+      0.3775,
+      0.8,
+      0.0825
+    ]
+  ],
+  "1451-dark-edit-dividend-account-currency.png": [
+    [
+      0.1,
+      0.3775,
+      0.8,
+      0.0825
+    ]
+  ],
+  "1451-dark-return-of-capital.png": [
+    [
+      0.1,
+      0.4256,
+      0.8,
+      0.0825
+    ]
+  ],
+  "1451-dark-return-of-capital-current.png": [
+    [
+      0.1,
+      0.4594,
+      0.0205,
+      0.02
+    ]
+  ],
+  "1451-dark-edit-return-of-capital.png": [
+    [
+      0.1,
+      0.3775,
+      0.8,
+      0.0825
+    ]
+  ]
+}
